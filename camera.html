@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HandsOff Camera</title>
+  <link rel="stylesheet" href="camera.css">
+</head>
+<body>
+
+  <!-- Screen 1: shown until the user opts in -->
+  <div id="prompt">
+    <video id="promptVideo" autoplay muted playsinline></video>
+    <div id="promptOverlay">
+      <div class="hand">&#9995;</div>
+      <p class="lead">Control this video<br>with hand gestures</p>
+      <button id="startBtn">START</button>
+      <p class="hint">your camera never leaves your device</p>
+    </div>
+  </div>
+
+  <!-- Screen 2: live camera + gesture tracking -->
+  <div id="stage" hidden>
+    <div class="cam">
+      <video id="video" autoplay muted playsinline></video>
+      <canvas id="canvas" width="240" height="180"></canvas>
+      <div id="loading">loading model&hellip;</div>
+    </div>
+    <div id="status">
+      <span class="lbl">state</span>
+      <span id="state">idle</span>
+      <span id="action">&mdash;</span>
+    </div>
+  </div>
+
+  <!-- MediaPipe must load before our script -->
+  <script src="vendor/hands/hands.js"></script>
+  <script src="camera.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="head">
+    <span class="brand">HANDSOFF</span>
+    <label class="switch" title="Turn HandsOff on or off">
+      <input type="checkbox" id="toggle">
+      <span class="track"></span>
+    </label>
+  </div>
+
+  <p class="state" id="stateText">Active &mdash; show an open palm at a playing video.</p>
+
+  <div class="sheet">
+    <div class="row"><span class="g">&#9995;&nbsp; open palm</span><span class="d">wake / listen</span></div>
+    <div class="row"><span class="g">&#9994;&nbsp; fist</span><span class="d">play / pause</span></div>
+    <div class="row"><span class="g">&#9996;&nbsp; peace &middot; hold</span><span class="d">2&times; speed</span></div>
+    <div class="row"><span class="g">&#128077;&nbsp; thumbs up</span><span class="d">skip +10s</span></div>
+    <div class="row"><span class="g">&#128078;&nbsp; thumbs down</span><span class="d">back &minus;10s</span></div>
+  </div>
+
+  <p class="foot">After waking with an open palm, make one gesture to act.</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
